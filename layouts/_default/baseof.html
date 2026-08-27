@@ -63,7 +63,10 @@
             <div class="nav-top">
                 <div class="site-logo">
                     <a href="/">
-                        <img src="/logo.png" alt="{{ .Site.Title }}" class="nav-logo">
+                        <picture>
+                            <source srcset="/logo.webp" type="image/webp">
+                            <img src="/logo@2x.png" alt="{{ .Site.Title }}" class="nav-logo" width="420" height="56">
+                        </picture>
                     </a>
                 </div>
                 <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
