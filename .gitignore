@@ -2,3 +2,6 @@ public/
 resources/_gen/
 .hugo_build.lock
 hugo_stats.json
+
+# Obsidian vault config (content/ is opened as a vault for editing posts)
+.obsidian/
