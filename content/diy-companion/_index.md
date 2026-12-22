@@ -13,12 +13,12 @@ description: "Five precision DIY tools in one iOS app — spirit level, wall sca
 </div>
 
 <div class="app-offer">
-<strong>Launch offer — £1.99 until 6 September 2026</strong>, then £3.99. One payment, yours forever.
+<strong>£3.99</strong> — one payment, yours forever.
 </div>
 
 <div class="app-shots">
     <img src="/images/diy-companion/01.webp" alt="Spirit level: hang shelves and frames perfectly level" width="230" loading="lazy">
-    <img src="/images/diy-companion/02.webp" alt="Wall scanner: find studs, metal and wiring before you drill" width="230" loading="lazy">
+    <img src="/images/diy-companion/02.webp" alt="Wall scanner: scan for hidden metal before you drill" width="230" loading="lazy">
     <img src="/images/diy-companion/03.webp" alt="A bright, steady inspection torch" width="230" loading="lazy">
     <img src="/images/diy-companion/04.webp" alt="Noise meter: check how loud it really is" width="230" loading="lazy">
     <img src="/images/diy-companion/05.webp" alt="An on-screen ruler for quick measurements" width="230" loading="lazy">
@@ -37,7 +37,7 @@ description: "Five precision DIY tools in one iOS app — spirit level, wall sca
 ## Key Features
 <ul style="list-style: none; padding: 0;">
     <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px; color: var(--accent-color);"><polyline points="20 6 9 17 4 12"></polyline></svg>Spirit Level — get a precise level reading using your device's sensors</li>
-    <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px; color: var(--accent-color);"><polyline points="20 6 9 17 4 12"></polyline></svg>Wall Scanner — detect studs and hidden objects behind walls</li>
+    <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px; color: var(--accent-color);"><polyline points="20 6 9 17 4 12"></polyline></svg>Wall Scanner — pick up steel and iron behind a wall, such as metal studs. It can't see wood, plastic or copper pipes, or most cables, and small screws may not show</li>
     <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px; color: var(--accent-color);"><polyline points="20 6 9 17 4 12"></polyline></svg>Ruler — an on-screen ruler in cm or inches, calibrated to your iPhone</li>
     <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px; color: var(--accent-color);"><polyline points="20 6 9 17 4 12"></polyline></svg>Noise Meter — measure ambient sound levels in real time</li>
     <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px; color: var(--accent-color);"><polyline points="20 6 9 17 4 12"></polyline></svg>Torch — a simple, reliable flashlight for working in dark spaces</li>

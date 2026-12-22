@@ -4,7 +4,7 @@ date: 2026-08-05T09:00:00Z
 draft: false
 categories: ["Tech"]
 tags: ["iOS", "Indie Dev", "App Store", "Swift"]
-description: "The app I've been building is live: a spirit level, wall scanner, torch, noise meter and ruler in one clean, ad-free app. Here's the story, and a launch offer."
+description: "The app I've been building is live: a spirit level, wall scanner, torch, noise meter and ruler in one clean, ad-free app. Here's the story."
 ---
 
 Every so often a job around the house needs a tool you don't have to hand. Is that shelf level? Where's the stud behind this plasterboard? What *is* that at the back of the cupboard? Your phone can already answer all of this. It just needs the right app.
@@ -13,7 +13,7 @@ That's **DIY Companion**: a spirit level, a metal and wall scanner, an inspectio
 
 <div class="app-shots">
     <img src="/images/diy-companion/01.webp" alt="Spirit level: hang shelves and frames perfectly level" width="230" loading="lazy">
-    <img src="/images/diy-companion/02.webp" alt="Wall scanner: find studs, metal and wiring before you drill" width="230" loading="lazy">
+    <img src="/images/diy-companion/02.webp" alt="Wall scanner: scan for hidden metal before you drill" width="230" loading="lazy">
     <img src="/images/diy-companion/04.webp" alt="Noise meter: check how loud it really is" width="230" loading="lazy">
     <img src="/images/diy-companion/06.webp" alt="No ads, no tracking, no subscriptions" width="230" loading="lazy">
 </div>
@@ -30,7 +30,7 @@ None of it felt proportionate to the job. These are small, simple tools that you
 
 **A precision spirit level.** Level shelves, frames and TVs with confidence. It uses motion smoothing to filter out hand-shake, so the reading holds steady, and it buzzes the moment you hit true level or plumb, with no need to stare at the screen.
 
-**A metal and wall scanner.** Using the iPhone's built-in magnetometer, it locates studs, screws, nails, wiring and pipes behind the wall, so you drill in the right spot the first time, not the third.
+**A metal and wall scanner.** Using the iPhone's built-in magnetometer, it picks up steel and iron behind the wall, such as metal studs. It can't see wood, plastic or copper pipes, or most cables, and small screws may not show, so treat it as a guide and check with a proper detector before you drill.
 
 **A bright inspection torch.** A steady, full-brightness light for behind furniture, under the sink, or into the dark corners the torch shortcut never quite reaches.
 
@@ -56,15 +56,17 @@ It also keeps the thing genuinely small. The download is about a megabyte, which
 
 And it's the honest answer to the privacy question. There are no analytics SDKs in DIY Companion because there are no SDKs at all — nothing was ever added that could phone home, so there's nothing to disable or opt out of. Fewer moving parts also means fewer things to break when iOS updates, which matters when it's one person maintaining it.
 
-## Launch offer
+## Price
 
-DIY Companion is normally £3.99, but it's **£1.99 until 6 September** as a launch offer. This is my first app and it has no reviews yet, so the early price is there to make it an easy decision. If it looks useful, now's the moment.
+DIY Companion is **£3.99**, paid once. The £1.99 launch offer ended on 6 September.
 
 <p class="app-badge"><a href="https://apps.apple.com/gb/app/diy-companion/id6771707298?ct=blog-launch"><img src="/images/appstore-badge.svg" alt="Download on the App Store" width="180" height="60"></a></p>
 
 Requires an iPhone running iOS 17 or later.
 
 If you give it a try, I'd genuinely love your feedback, and a rating on the App Store helps a small indie app more than you'd think. Happy building.
+
+*Updated 22 December 2026: removed the ended launch offer, and corrected what the wall scanner can detect.*
 
 *Sensor accuracy depends on your device's hardware and calibration. DIY Companion is not a substitute for professional tools on safety-critical work.*
 
