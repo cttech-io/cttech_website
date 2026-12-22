@@ -23,6 +23,21 @@ title = 'cttech.io'
     weight = 10
     parent = 'Apps'
   [[menu.main]]
+    name = 'Glances'
+    url = '/glances/'
+    weight = 20
+    parent = 'Apps'
+  [[menu.main]]
+    name = 'Lighthouse'
+    url = '/lighthouse/'
+    weight = 30
+    parent = 'Apps'
+  [[menu.main]]
+    name = 'Commutable'
+    url = '/commutable/'
+    weight = 40
+    parent = 'Apps'
+  [[menu.main]]
     name = 'Gallery'
     url = '/gallery/'
     weight = 20
