@@ -16,21 +16,17 @@ menus:
     </div>
 </div>
 
-<div class="app-offer">
-<strong>In public beta.</strong> Glances is free to try through TestFlight, Apple's app for testing betas. It isn't on the App Store yet.
-</div>
-
-<div class="app-shots">
-    <img src="/images/glances/01.webp" alt="The Widgets tab previewing the Lock Screen widgets, with the next event at 10:00" width="230" loading="lazy">
-    <img src="/images/glances/02.webp" alt="The large Home Screen widget, with today's events, reminders and hourly weather" width="230" loading="lazy">
-    <img src="/images/glances/03.webp" alt="The Calendar tab's Day view, with a reminder planned in as a time block" width="230" loading="lazy">
-    <img src="/images/glances/04.webp" alt="The Calendar tab's Agenda view, with events and reminders in one list" width="230" loading="lazy">
-    <img src="/images/glances/05.webp" alt="The Today tab, with the day's events and reminders" width="230" loading="lazy">
-    <img src="/images/glances/06.webp" alt="The Tasks tab, with reminder lists and counts" width="230" loading="lazy">
+<div class="app-hero-shots">
+    <img src="/images/glances/home-screen.webp" alt="An iPhone Home Screen with the large and medium Glances widgets, showing the next event, the rest of the day, reminders and hourly weather, and a countdown in the Dynamic Island" width="760" height="1652">
+    <img src="/images/glances/lock-screen.webp" alt="An iPhone Lock Screen with the Glances widget and a live countdown to the next event" width="760" height="1652">
 </div>
 
 <div class="app-badge">
     <a class="button primary" href="https://testflight.apple.com/join/tQwA851G">Join the beta on TestFlight</a>
+</div>
+
+<div class="app-offer">
+<strong>In public beta.</strong> Glances is free to try through TestFlight, Apple's app for testing betas. It isn't on the App Store yet.
 </div>
 
 ## Key Features
@@ -45,6 +41,17 @@ menus:
 {{< feature >}}**Siri and Shortcuts**: ask what's next, or whether it's going to rain{{< /feature >}}
 {{< feature >}}**Privacy options**: hide titles while your iPhone is locked, or hide calendars and lists during a Focus{{< /feature >}}
 </ul>
+
+## Inside the app
+The widgets have a full day planner behind them, and the Widgets tab shows how each one will look before you add it.
+
+<div class="app-shots">
+    <img src="/images/glances/05.webp" alt="The Today tab, with the day's events and reminders" width="230" loading="lazy">
+    <img src="/images/glances/03.webp" alt="The Calendar tab's Day view, with a reminder planned in as a time block" width="230" loading="lazy">
+    <img src="/images/glances/04.webp" alt="The Calendar tab's Agenda view, with events and reminders in one list" width="230" loading="lazy">
+    <img src="/images/glances/06.webp" alt="The Tasks tab, with reminder lists and counts" width="230" loading="lazy">
+    <img src="/images/glances/01.webp" alt="The Widgets tab previewing the Lock Screen widgets, with the next event at 10:00" width="230" loading="lazy">
+</div>
 
 ## It uses what you already have
 Glances works with the calendars and reminders already on your iPhone, so there's nothing to move across and nothing new to sign up for. Add an event in Glances and it's in Apple's Calendar app too.
