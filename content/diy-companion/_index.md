@@ -3,6 +3,10 @@ title: "DIY Companion"
 date: 2026-05-21T08:30:00+01:00
 draft: false
 description: "Five precision DIY tools in one iOS app — spirit level, wall scanner, torch, noise meter and ruler. No ads, no subscriptions, no tracking."
+menus:
+  main:
+    parent: Apps
+    weight: 10
 ---
 
 <div class="app-header">

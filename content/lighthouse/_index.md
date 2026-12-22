@@ -3,6 +3,10 @@ title: "Lighthouse"
 date: 2026-12-22T09:04:00Z
 draft: false
 description: "A free, open-source game launcher for Android handhelds, built to be driven entirely from a controller. No ads, no accounts, no tracking."
+menus:
+  main:
+    parent: Apps
+    weight: 30
 ---
 
 <div class="app-header">

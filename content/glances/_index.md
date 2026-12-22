@@ -3,6 +3,10 @@ title: "Glances"
 date: 2026-12-22T09:00:00Z
 draft: false
 description: "Your next event, reminders and the weather on your Lock Screen and Home Screen. A day planner and widgets for iPhone and iPad, now in public beta."
+menus:
+  main:
+    parent: Apps
+    weight: 20
 ---
 
 <div class="app-header">
