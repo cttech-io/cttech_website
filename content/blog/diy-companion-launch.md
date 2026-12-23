@@ -58,7 +58,7 @@ And it's the honest answer to the privacy question. There are no analytics SDKs 
 
 ## Price
 
-DIY Companion is **£3.99**, paid once. The £1.99 launch offer ended on 6 September.
+DIY Companion is **£1.99**, paid once.
 
 <p class="app-badge"><a href="https://apps.apple.com/gb/app/diy-companion/id6771707298?ct=blog-launch"><img src="/images/appstore-badge.svg" alt="Download on the App Store" width="180" height="60"></a></p>
 

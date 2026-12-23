@@ -17,7 +17,7 @@ menus:
 </div>
 
 <div class="app-offer">
-<strong>£3.99</strong> — one payment, yours forever.
+<strong>£1.99</strong> — one payment, yours forever.
 </div>
 
 <div class="app-shots">
